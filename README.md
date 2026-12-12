@@ -1,1 +1,3 @@
-# hw01-hello
+# hw01-hello 
+`node -v`: v26.14.0
+`git --version`: git version 2.56.1.windows.2
